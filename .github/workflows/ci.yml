@@ -31,7 +31,7 @@ jobs:
           go-version-file: go.mod
           cache-dependency-path: go.sum
       - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libsystemd-dev
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           # Pinned so a new linter release cannot fail a commit that changed no code.
           version: v2.15.0
